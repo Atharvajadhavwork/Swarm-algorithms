@@ -1,0 +1,13 @@
+<launch>
+
+    <group ns="drone2">
+
+        <node pkg="drone2_gpr_leader"
+              type="drone2_node.py"
+              name="drone2_node"
+              output="screen"
+              respawn="false" />
+
+    </group>
+
+</launch>

@@ -1,0 +1,21 @@
+<launch>
+
+    <!-- Start SITL Manager -->
+    <node pkg="sitl_manager"
+          type="sitl_manager.py"
+          name="sitl_manager"
+          output="screen" />
+
+    <!-- Drone 1 -->
+    <include file="$(find drone1_central_agent)/launch/central_agent.launch" />
+
+    <!-- Drone 2 -->
+    <include file="$(find drone2_gpr_leader)/launch/drone2.launch" />
+
+    <!-- Drone 3 -->
+    <include file="$(find drone3_gpr_follower)/launch/drone3.launch" />
+
+    <!-- Drone 4 -->
+    <include file="$(find drone4_safe_drone)/launch/drone4.launch" />
+
+</launch>

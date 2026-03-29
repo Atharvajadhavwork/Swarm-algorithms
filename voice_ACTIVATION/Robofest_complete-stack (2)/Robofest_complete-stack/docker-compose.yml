@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  robofest:
+    build: .
+    container_name: robofest-pipeline
+    # Enable audio device access
+    devices:
+      - /dev/snd:/dev/snd
+    # Pass audio environment variables
+    environment:
+      - PULSE_SERVER=/run/user/1000/pulse/native
+      - ASR_BACKEND=vosk
+    # Mount pulseaudio socket for audio
+    volumes:
+      - /run/user/1000/pulse:/run/user/1000/pulse:ro
+      - /etc/asound.conf:/etc/asound.conf:ro
+      - ./flight_data_log.csv:/app/flight_data_log.csv
+    # Keep container running
+    stdin_open: true
+    tty: true
+    # Restart policy
+    restart: unless-stopped

@@ -1,0 +1,13 @@
+<launch>
+
+    <group ns="drone4">
+
+        <node pkg="drone4_safe_drone"
+              type="drone4_node.py"
+              name="drone4_node"
+              output="screen"
+              respawn="false" />
+
+    </group>
+
+</launch>

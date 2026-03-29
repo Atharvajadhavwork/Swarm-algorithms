@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>voice_activation</name>
+  <version>0.0.1</version>
+  <description>Voice activation wrapper</description>
+
+  <maintainer email="atharva@todo.todo">Atharva</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+
+</package>

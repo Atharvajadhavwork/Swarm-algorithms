@@ -1,0 +1,10 @@
+numpy
+scipy
+sounddevice
+rapidfuzz
+vosk
+SpeechRecognition
+pymavlink
+opencv-python
+pandas
+faster-whisper

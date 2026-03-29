@@ -1,0 +1,15 @@
+<launch>
+
+    <!-- Drone 1 Central Brain -->
+    <node pkg="drone1_central_agent"
+          type="main.py"
+          name="drone1_central_agent"
+          output="screen" />
+
+    <!-- Drone 1 Vision System -->
+    <node pkg="drone1_central_agent"
+          type="vision_node.py"
+          name="drone1_vision"
+          output="screen" />
+
+</launch>
